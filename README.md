@@ -2,6 +2,8 @@
 
 [简体中文](README_CN.md)
 
+**Technical stack** · Python, ANSYS Fluent, Gaussian processes, neural-network surrogates
+
 ## Project Overview
 
 Hicks–Henne geometry perturbations, Latin hypercube sampling and exploratory aerodynamic optimization.
@@ -36,7 +38,7 @@ The audited real_surrogate_v3 report flags OASPL_available=false, CV_thresholds_
 
 ## Repository Structure
 
-This entry contains the English and Chinese technical summaries. The corresponding local evidence package holds the supporting files and replay artifacts where available.
+This public edition includes bilingual technical notes and a system diagram. The setup section describes the historical engineering environment and entry points.
 
 ## Installation and Usage
 

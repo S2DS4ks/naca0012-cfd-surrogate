@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+**技术栈** · Python, ANSYS Fluent, Gaussian processes, neural-network surrogates
+
 ## 项目简介
 
 采用 Hicks–Henne 扰动和拉丁超立方采样进行气动计算与代理优化探索。
@@ -36,7 +38,7 @@ $$
 
 ## 仓库结构
 
-本仓库提供中英文技术说明。原始支撑资料及可用的复现产物收录在配套本地资料包。
+公开版本提供双语技术说明和架构图。下方运行说明对应历史工程环境与入口。
 
 ## 环境与用法
 
