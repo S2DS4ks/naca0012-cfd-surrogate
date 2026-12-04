@@ -2,13 +2,11 @@
 
 [简体中文](README_CN.md)
 
-**Technical stack** · Python, ANSYS Fluent, Gaussian processes, neural-network surrogates
-
-## Project Overview
-
 Hicks–Henne geometry perturbations, Latin hypercube sampling and exploratory aerodynamic optimization.
 
-## System Architecture
+**Technical stack** · Python, ANSYS Fluent, Gaussian processes, neural-network surrogates
+
+## System architecture
 
 ```mermaid
 flowchart LR
@@ -19,35 +17,22 @@ flowchart LR
     A --> B --> C --> D
 ```
 
+## Parameterization, surrogates and validation
 
-## Mathematical Modeling
+Hicks–Henne bumps perturb the baseline geometry. Latin hypercube sampling creates candidate geometries, CFD computes aerodynamic coefficients, and a Gaussian-process or neural-network surrogate supports exploratory Pareto search. Each model result refers to a specific dataset version.
 
 $$
-y(x)=y_0(x)+\sum_i a_i b_i(x),\qquad \min(-C_l,C_d)
+y(x)=y_0(x)+\sum_k a_k b_k(x),\quad \min(-C_l,C_d)
 $$
 
-## Algorithms and Implementation
+## Existing results and validation boundary
 
-Geometry samples feed Fluent runs and coefficient processing. GP and BP surrogate artifacts are tied to dataset versions and feed a Pareto exploration of lift and drag.
+The reviewed optimization summary records missing OASPL, failed cross-validation gates and no release. The artifacts support exploration of lift and drag. Acoustic claims and verified improvement are outside the demonstrated scope.
 
-## Experimental or Simulation Results
+## How to run
 
-The audited real_surrogate_v3 report flags OASPL_available=false, CV_thresholds_passed=false and release=false. It supports exploratory CFD and surrogate results only.
+The public edition is a technical study. Executing the original workflow requires the original inputs, software and applicable permissions.
 
+## Evidence and provenance
 
-
-## Repository Structure
-
-This public edition includes bilingual technical notes and a system diagram. The setup section describes the historical engineering environment and entry points.
-
-## Installation and Usage
-
-Python dependencies are listed in the archived requirements manifests. CFD requires the matching Fluent setup and licensed runtime. No solver or training was rerun.
-
-## References and Attribution
-
-original geometry scripts, CFD production tree and real_surrogate_v3 optimization summary.
-
-Unpublished thesis material, CFD data, scripts and figures need research clearance. Vendor runtime and software licensing files are excluded.
-
-Redistribution of source artifacts is subject to their respective owners' permission.
+Source: versioned geometry, Fluent batch and surrogate summaries. Unpublished CFD data, thesis material and code remain local.
